@@ -4,7 +4,7 @@
 
 ## ขึ้นเว็บด้วย GitHub Pages (ฟรี)
 
-1. สมัคร/ล็อกอิน github.com แล้วกด **New repository** ตั้งชื่อ เช่น `kapook-2027` เลือก **Public** (GitHub Pages ฟรีต้องเป็น Public; ข้อมูลเงินไม่ได้อยู่ใน repo อยู่ในเครื่องหรือ Supabase)
+1. สมัคร/ล็อกอิน github.com แล้วกด **New repository** ตั้งชื่อ เช่น `kapook-2027` เลือก **Public** (GitHub Pages ฟรีต้องเป็น Public; บิลประจำที่ตั้งไว้ในโค้ดใครเปิด repo ก็เห็น ส่วนเงินเดือนและข้อมูลที่กรอกเองอยู่ในเครื่องหรือ Supabase)
 2. ในหน้า repo กด **Add file › Upload files** ลากไฟล์ `index.html`, `README.md`, `supabase.sql` ขึ้นไป แล้วกด **Commit changes**
 3. ไปที่ **Settings › Pages** ช่อง *Branch* เลือก `main` และ `/ (root)` แล้วกด **Save**
 4. รอ 1–2 นาที เว็บจะอยู่ที่ `https://<ชื่อบัญชี>.github.io/kapook-2027/`
